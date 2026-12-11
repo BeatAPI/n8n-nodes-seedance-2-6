@@ -1,0 +1,62 @@
+{
+  "name": "n8n-nodes-seedance-2-6",
+  "version": "0.1.0",
+  "description": "Seedance 2.6 partner teaser tracker for n8n. Rehearse the 45s / 70-reference HappyWan comparison with a community node or an install-free HTTP workflow.",
+  "keywords": [
+    "seedance-2-6",
+    "seedance-2-6-api",
+    "happywan-vs-seedance-2-6",
+    "45s-video",
+    "70-references",
+    "bytedance",
+    "beatapi",
+    "ai-video",
+    "happywan",
+    "seedance-2-5",
+    "text-to-video",
+    "image-to-video",
+    "reference-to-video",
+    "n8n",
+    "n8n-nodes",
+    "n8n-community-node",
+    "n8n-community-node-package",
+    "workflow-automation",
+    "native-http",
+    "video-api"
+  ],
+  "license": "MIT",
+  "homepage": "https://beatapi.io/seedance-2.5-api",
+  "author": {
+    "name": "BeatAPI",
+    "email": "support@beatapi.io"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BeatAPI/n8n-nodes-seedance-2-6.git"
+  },
+  "scripts": {
+    "build": "tsc && cp nodes/BeatApiSeedance26/beatapi.svg dist/nodes/BeatApiSeedance26/beatapi.svg",
+    "test": "npm run build && node tests/verify-package.mjs && node --test tests/native-workflow.test.mjs"
+  },
+  "files": [
+    "dist",
+    "workflows"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/BeatApiApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/BeatApiSeedance26/BeatApiSeedance26.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "n8n-workflow": "^1.82.0",
+    "typescript": "^5.8.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
