@@ -1,14 +1,22 @@
+<p align="center"><a href="https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=n8n-nodes-seedance-2-6"><img src="https://raw.githubusercontent.com/BeatAPI/awesome-seedance-2-6-prompts/main/assets/readme-hero.webp" alt="Seedance 2.6 by BeatAPI" width="100%" /></a></p>
+
 # Seedance 2.6 for n8n · compare live video tasks
 
+**[Prompt Gallery (60 Clips)](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) · [API Starter Kit](https://github.com/BeatAPI/seedance-2-6-api) · [MCP Server](https://github.com/BeatAPI/seedance-2-6-mcp) · [n8n Node](https://github.com/BeatAPI/n8n-nodes-seedance-2-6) · [ComfyUI Nodes](https://github.com/BeatAPI/seedance-2-6-comfyui) · [Live HF MCP Explorer](https://huggingface.co/spaces/karmen-beatapi/seedance-2-6-mcp?utm_source=github&utm_medium=readme&utm_campaign=n8n-nodes-seedance-2-6) · [BeatAPI HappyWan 45s](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=n8n-nodes-seedance-2-6) & [Seedance 2.5 API](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=n8n-nodes-seedance-2-6)**
+
+## Quick Start · import the native HTTP workflow
+
+In the n8n workflow menu, choose **Import from URL** and paste this address.
+
+```text
+https://raw.githubusercontent.com/BeatAPI/n8n-nodes-seedance-2-6/main/workflows/seedance-2-6-native-http-workflow.json
+```
+
+1. Add your BeatAPI key as an HTTP Bearer Auth credential. Select it on **Create video** and **Get task**.
+2. Open **Video settings** and enter your prompt. Choose `seedance-2.5` for a five-second control or `happywan` for a take longer than 30 seconds.
+3. Select **Execute workflow** to submit one billable job. Open **Video result** for its URL. The workflow limits retries and reuses the submission idempotency key.
+
 **Pre-Release / Partner Teaser Tracker · Pre-Release Watchlist · 11 December 2026.** [Renoise's partner teaser](https://x.com/renoiseai/status/2131021912281338347) describes 45-second takes, 70 reference files and character continuity across styles. ByteDance has yet to confirm a public Seedance 2.6 API ID.
-
-The native HTTP workflow submits one job and polls its task ID. Use a five-second Seedance 2.5 run to check your credentials. Change the model to HappyWan when you need to test a continuous take beyond 30 seconds.
-
-## Import without a community node
-
-1. Import [the native HTTP workflow](workflows/seedance-2-6-native-http-workflow.json) into n8n.
-2. Create an HTTP Bearer Auth credential with your BeatAPI key. Select it on both **Create video** and **Get task**.
-3. In **Video settings**, choose `seedance-2.5` or `happywan`, enter the prompt and set the duration. Run the workflow to submit a billable job. **Video result** exposes the returned URL. The workflow bounds retries and keeps a submission idempotency key.
 
 ## Community node
 
