@@ -1,10 +1,11 @@
 {
   "name": "n8n-nodes-seedance-2-6",
   "version": "0.1.0",
-  "description": "Seedance 2.6 partner teaser tracker for n8n. Rehearse the 45s / 70-reference HappyWan comparison with a community node or an install-free HTTP workflow.",
+  "description": "Seedance 2.6 & 2.6 Flash n8n community node & native HTTP workflow (announced Dec 16, 2026 at Volcano Engine FORCE; API launching soon) with live Seedance 2.5 & HappyWan support.",
   "keywords": [
     "seedance-2-6",
     "seedance-2-6-api",
+    "seedance-2-6-flash",
     "happywan-vs-seedance-2-6",
     "45s-video",
     "70-references",
@@ -25,7 +26,7 @@
     "video-api"
   ],
   "license": "MIT",
-  "homepage": "https://beatapi.io/seedance-2.5-api",
+  "homepage": "https://beatapi.io/seedance-2.6-api",
   "author": {
     "name": "BeatAPI",
     "email": "support@beatapi.io"

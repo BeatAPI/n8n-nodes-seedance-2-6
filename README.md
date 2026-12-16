@@ -1,8 +1,10 @@
-<p align="center"><a href="https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=n8n-nodes-seedance-2-6"><img src="https://raw.githubusercontent.com/BeatAPI/awesome-seedance-2-6-prompts/main/assets/readme-hero.webp" alt="Seedance 2.6 by BeatAPI" width="100%" /></a></p>
+<p align="center"><a href="https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=n8n-nodes-seedance-2-6"><img src="https://raw.githubusercontent.com/BeatAPI/awesome-seedance-2-6-prompts/main/assets/readme-hero.webp" alt="Seedance 2.6 for n8n by BeatAPI" width="100%" /></a></p>
 
-# Seedance 2.6 for n8n · compare live video tasks
+# Seedance 2.6 & 2.6 Flash for n8n · compare live video tasks
 
-**[Prompt Gallery (60 Clips)](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) · [API Starter Kit](https://github.com/BeatAPI/seedance-2-6-api) · [MCP Server](https://github.com/BeatAPI/seedance-2-6-mcp) · [n8n Node](https://github.com/BeatAPI/n8n-nodes-seedance-2-6) · [ComfyUI Nodes](https://github.com/BeatAPI/seedance-2-6-comfyui) · [Live HF MCP Explorer](https://huggingface.co/spaces/karmen-beatapi/seedance-2-6-mcp?utm_source=github&utm_medium=readme&utm_campaign=n8n-nodes-seedance-2-6) · [BeatAPI HappyWan 45s](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=n8n-nodes-seedance-2-6) & [Seedance 2.5 API](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=n8n-nodes-seedance-2-6)**
+**[Seedance 2.6 API (Launching Soon)](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=n8n-nodes-seedance-2-6) · [Prompt Gallery (60 Baselines)](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) · [API Starter Kit](https://github.com/BeatAPI/seedance-2-6-api) · [MCP Server](https://github.com/BeatAPI/seedance-2-6-mcp) · [ComfyUI Nodes](https://github.com/BeatAPI/seedance-2-6-comfyui) · [BeatAPI HappyWan 45s](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=n8n-nodes-seedance-2-6) & [Seedance 2.5 API](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=n8n-nodes-seedance-2-6)**
+
+> **Officially announced Dec 16, 2026 at Volcano Engine FORCE (Seedance 2.6 + Seedance 2.6 Flash confirmed; Seedance 3.0 slated for Early 2027) · Official API launching soon · Live baseline on Seedance 2.5 & HappyWan.**
 
 ## Quick Start · import the native HTTP workflow
 
@@ -13,10 +15,8 @@ https://raw.githubusercontent.com/BeatAPI/n8n-nodes-seedance-2-6/main/workflows/
 ```
 
 1. Add your BeatAPI key as an HTTP Bearer Auth credential. Select it on **Create video** and **Get task**.
-2. Open **Video settings** and enter your prompt. Choose `seedance-2.5` for a five-second control or `happywan` for a take longer than 30 seconds.
+2. Open **Video settings** and enter your prompt. Choose `seedance-2.5` for a five-second control or `happywan` for a take longer than 30 seconds. Once Seedance 2.6 / 2.6 Flash API IDs open, enter the confirmed ID in the same field.
 3. Select **Execute workflow** to submit one billable job. Open **Video result** for its URL. The workflow limits retries and reuses the submission idempotency key.
-
-**Pre-Release / Partner Teaser Tracker · Pre-Release Watchlist · 11 December 2026.** [Renoise's partner teaser](https://x.com/renoiseai/status/2131021912281338347) describes 45-second takes, 70 reference files and character continuity across styles. ByteDance has yet to confirm a public Seedance 2.6 API ID.
 
 ## Community node
 
@@ -24,12 +24,12 @@ Clone the repository. Run `npm ci && npm test`, then `npm pack` to create the in
 
 The test suite type-checks the node, checks its packaged entry points and exercises the success, retry and terminal-failure branches in the native workflow.
 
-## HappyWan vs Seedance 2.6
+## HappyWan vs Seedance 2.5 vs Seedance 2.6 (16 Dec 2026)
 
-| Model | Evidence on 11 Dec 2026 | Maximum single generation | Reference inputs | API model ID |
+| Model | Status (16 Dec 2026) | Maximum single generation | Reference inputs | API model ID |
 | --- | --- | --- | --- | --- |
 | [Seedance 2.5](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=n8n-nodes-seedance-2-6) | Live on BeatAPI | 30 seconds | 30 images + 10 videos + 10 audio files | `seedance-2.5` |
 | [HappyWan](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=n8n-nodes-seedance-2-6) | Live on BeatAPI | 45 seconds | 50 images + 10 videos + 10 audio files | `happywan` |
-| [Seedance 2.6](https://x.com/renoiseai/status/2131021912281338347) | Renoise partner teaser | 45 seconds claimed | 70 total claimed. Media split unconfirmed. | Awaiting official ID |
+| [Seedance 2.6 & 2.6 Flash](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=n8n-nodes-seedance-2-6) | Announced Dec 16 at Volcano Engine FORCE · API launching soon | Up to 45 seconds (announced) | Up to 70 references (exact API split pending) | Launching soon (pending) |
 
-Pick an attributed prompt and its Seedance 2.5 baseline clip in the [comparison gallery](https://github.com/BeatAPI/awesome-seedance-2-6-prompts). The teaser supplies no matched 2.6 output for measuring quality.
+Pick an attributed prompt and its Seedance 2.5 baseline clip in the [comparison gallery](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) or browse 300+ playable examples at [beatapi.io/seedance-2-5-prompts](https://beatapi.io/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=n8n-nodes-seedance-2-6).
