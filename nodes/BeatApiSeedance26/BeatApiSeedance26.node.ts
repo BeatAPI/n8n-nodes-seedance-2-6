@@ -9,7 +9,8 @@ export class BeatApiSeedance26 implements INodeType {
     group: ['transform'],
     version: 1,
     subtitle: '={{$parameter["operation"]}}',
-    description: "Seedance 2.6 partner teaser tracker for n8n. Rehearse the 45s / 70-reference HappyWan comparison with a community node or an install-free HTTP workflow.",
+    description:
+      'Seedance 2.6 & 2.6 Flash video node for n8n (official API launching soon) with live Seedance 2.5, Seedance 2.5 Flash, and HappyWan support via BeatAPI.',
     defaults: { name: 'BeatAPI Seedance 2.6' },
     inputs: ['main'],
     outputs: ['main'],

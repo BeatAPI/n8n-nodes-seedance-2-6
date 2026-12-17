@@ -1,4 +1,4 @@
-<p align="center"><a href="https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=n8n-nodes-seedance-2-6"><img src="https://raw.githubusercontent.com/BeatAPI/awesome-seedance-2-6-prompts/main/assets/readme-hero.webp" alt="Seedance 2.6 for n8n by BeatAPI" width="100%" /></a></p>
+<p align="center"><a href="https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=n8n-nodes-seedance-2-6"><img src="./assets/readme-hero.webp" alt="Seedance 2.6 for n8n by BeatAPI" width="100%" /></a></p>
 
 # Seedance 2.6 & 2.6 Flash for n8n · compare live video tasks
 
@@ -22,9 +22,9 @@ https://raw.githubusercontent.com/BeatAPI/n8n-nodes-seedance-2-6/main/workflows/
 2. Open **Video settings** and enter your prompt. Choose `seedance-2.5` for a five-second control or `happywan` for a take longer than 30 seconds. Once Seedance 2.6 / 2.6 Flash API IDs open, enter the confirmed ID in the same field.
 3. Select **Execute workflow** to submit one billable job. Open **Video result** for its URL. The workflow limits retries and reuses the submission idempotency key.
 
-## Community node
+## Community node (`@beatapi/n8n-nodes-seedance-2-6`)
 
-Clone the repository. Run `npm ci && npm test`, then `npm pack` to create the installable package for a self-hosted n8n instance. Import [the two-node quickstart](workflows/quickstart-workflow.json) after installing the node and selecting a BeatAPI credential. **Model ID** accepts the live model. The three reference fields take one HTTPS URL per line. For a 70-reference HappyWan job, use up to 50 images, 10 videos and 10 audio files. The 2.5 image cap is 30.
+Install `@beatapi/n8n-nodes-seedance-2-6` via **Settings -> Community Nodes** in n8n (or clone this repo and run `npm install && npm run build && npm test && npm pack` for local installation). Import [the two-node quickstart](workflows/quickstart-workflow.json) after installing the node and selecting a BeatAPI credential. **Model ID** accepts the live model (`seedance-2.5`, `seedance-2.5-flash`, or `happywan`, plus the confirmed Seedance 2.6 / 2.6 Flash ID on Day-1). The three reference fields take one HTTPS URL per line. For a 70-reference HappyWan job, use up to 50 images, 10 videos and 10 audio files. The 2.5 image cap is 30.
 
 The test suite type-checks the node, checks its packaged entry points and exercises the success, retry and terminal-failure branches in the native workflow.
 

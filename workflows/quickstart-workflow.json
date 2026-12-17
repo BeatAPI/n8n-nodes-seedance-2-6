@@ -24,7 +24,7 @@
       },
       "id": "10000000-0000-4000-8000-000000000002",
       "name": "BeatAPI Seedance 2.6",
-      "type": "n8n-nodes-seedance-2-6.n8nnodesseedance26",
+      "type": "@beatapi/n8n-nodes-seedance-2-6.n8nnodesseedance26",
       "typeVersion": 1,
       "position": [
         520,
