@@ -33,7 +33,7 @@
             },
             {
               "name": "BEATAPI_MODEL",
-              "value": "seedance-2.5",
+              "value": "seedance-2.6",
               "type": "string",
               "id": "387e5466-bd1a-4870-9785-9e7305d136bd"
             },
@@ -45,7 +45,7 @@
             },
             {
               "name": "duration",
-              "value": 5,
+              "value": 8,
               "id": "9d04c1c7-0c9c-4fc5-bd24-ae6ba2209ad8",
               "type": "number"
             }
@@ -79,7 +79,7 @@
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={{ { model: $('Video settings').first().json.BEATAPI_MODEL, prompt: $('Video settings').first().json.prompt, duration: $('Video settings').first().json.duration, resolution: '720p', aspect_ratio: '16:9' } }}",
+        "jsonBody": "={{ { model: $('Video settings').first().json.BEATAPI_MODEL, prompt: $('Video settings').first().json.prompt, duration: $('Video settings').first().json.duration, resolution: '720p', aspect_ratio: '16:9', generate_audio: true, task_type: 'auto' } }}",
         "options": {
           "timeout": 30000,
           "redirect": {
