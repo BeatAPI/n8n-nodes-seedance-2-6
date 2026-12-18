@@ -10,7 +10,7 @@ export class BeatApiSeedance26 implements INodeType {
     version: 1,
     subtitle: '={{$parameter["operation"]}}',
     description:
-      'Seedance 2.6 & 2.6 Flash video node for n8n (official API launching soon) with live Seedance 2.5, Seedance 2.5 Flash, and HappyWan support via BeatAPI.',
+      'Seedance 2.6 (4-30s, 720p/1080p/4K, 50 refs, Video Edit & Extend) & 2.6 Flash video node for n8n (BeatAPI gateway coming soon) with live Seedance 2.5, Seedance 2.5 Flash, and HappyWan support.',
     defaults: { name: 'BeatAPI Seedance 2.6' },
     inputs: ['main'],
     outputs: ['main'],
@@ -50,8 +50,9 @@ export class BeatApiSeedance26 implements INodeType {
         displayName: 'Resolution',
         name: 'resolution',
         type: 'options',
-        options: [{"name":"480p","value":"480p"},{"name":"720p","value":"720p"},{"name":"1080p","value":"1080p"},{"name":"4K","value":"4K"}],
+        options: [{"name":"480p (Seedance 2.5 / HappyWan only)","value":"480p"},{"name":"720p","value":"720p"},{"name":"1080p","value":"1080p"},{"name":"4K","value":"4K"}],
         default: "720p",
+        description: '480p is for live seedance-2.5 / happywan baselines; Seedance 2.6 starts at 720p (720p/1080p/4K).',
         displayOptions: { hide: { operation: ['getTask'] } },
       },
       {
@@ -68,6 +69,7 @@ export class BeatApiSeedance26 implements INodeType {
         type: 'number',
         typeOptions: { minValue: 4, maxValue: 45 },
         default: 5,
+        description: '4-30s for Seedance 2.5 / 2.6; 4-45s for HappyWan.',
         displayOptions: { show: { operation: ['generate', 'extend'] } },
       },
       {
