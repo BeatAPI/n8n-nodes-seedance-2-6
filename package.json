@@ -1,7 +1,7 @@
 {
   "name": "@beatapi/n8n-nodes-seedance-2-6",
   "version": "0.1.2",
-  "description": "LIVE Seedance 2.6 (4-30s, 720p/1080p/4K, 50 refs, edit/extend) & Seedance 2.6 Flash n8n community node & native HTTP workflow on BeatAPI (20% off launch pricing, 100% failed-task refund).",
+  "description": "Seedance 2.6 and Flash n8n community node and native HTTP workflow for video generation.",
   "keywords": [
     "seedance-2-6",
     "seedance-2-6-api",
