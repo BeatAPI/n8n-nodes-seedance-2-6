@@ -4,7 +4,7 @@ import path from 'node:path';
 
 const pkg = JSON.parse(fs.readFileSync('package.json', 'utf8'));
 assert.equal(pkg.name, '@beatapi/n8n-nodes-seedance-2-6', 'package.json name must be scoped @beatapi/n8n-nodes-seedance-2-6');
-assert.equal(pkg.version, '0.1.2', 'package.json version must be 0.1.2');
+assert.equal(pkg.version, '0.1.3', 'package.json version must be 0.1.3');
 assert.doesNotMatch(pkg.description, new RegExp('coming' + '\\s+soon', 'i'), 'package.json description must reflect LIVE status');
 assert.ok(pkg.keywords?.includes('n8n-community-node-package'), 'package.json must include n8n-community-node-package keyword');
 assert.equal(pkg.publishConfig?.access, 'public', 'publishConfig.access must be public');
